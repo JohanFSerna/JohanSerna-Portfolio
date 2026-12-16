@@ -67,6 +67,22 @@ body {
     object-fit: contain;
 }
 
+.folder-container::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 28%;
+    height: 38%;
+    background: linear-gradient(
+        to right,
+        transparent 0%,
+        #000000 100%
+    );
+    pointer-events: none;
+    z-index: 1;
+}
+
 /* 5. Subtítulo sobre el folder */
 .folder-content {
     position: absolute;
