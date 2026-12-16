@@ -106,11 +106,12 @@ body {
 
 /* 3. Área principal */
 .hero {
-    min-height: calc(100vh - 75px);
+    height: calc(100vh - 90px);
     display: flex;
     align-items: center;
     justify-content: center;
     padding: 20px;
+    overflow: hidden;
 }
 
 /* 4. Folder */
