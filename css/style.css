@@ -118,6 +118,7 @@ body {
     position: relative;
     width: min(100%, 460px);
     margin: 0 auto;
+    transform: translateY(-20px);
 }
 
 .folder-image {
