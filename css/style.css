@@ -89,6 +89,21 @@ body {
     color: #ffffff;
 }
 
+.main-nav a.active {
+    color: #ffffff;
+    position: relative;
+}
+
+.main-nav a.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 100%;
+    height: 2px;
+    background-color: #ffffff;
+}
+
 /* 3. Área principal */
 .hero {
     min-height: calc(100vh - 75px);
