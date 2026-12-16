@@ -69,7 +69,7 @@
                             felipeserna1220@gmail.com
                         </a>
                         <button type="button"
-                                onclick="navigator.clipboard.writeText('felipeserna1220@gmail.com')">
+                                onclick="navigator.clipboard.writeText('felipeserna1220@gmail.com').then(() => { this.textContent = 'Copied!'; setTimeout(() => this.textContent = 'Copy', 2000); })">
                             Copy
                         </button>
                     </div>
