@@ -1,8 +1,6 @@
 
-
 /* =================================
    JOHAN SERNA - PORTFOLIO
-   Main Stylesheet
 ================================= */
 
 /* 1. Reset general */
@@ -12,69 +10,27 @@
     box-sizing: border-box;
 }
 
-/* 2. Fondo general */
 body {
     min-height: 100vh;
-    background-color: #000000;
+    background: #000000;
     color: #ffffff;
     font-family: Arial, Helvetica, sans-serif;
 }
 
-/* 3. Contenedor principal */
-.hero {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 40px 20px;
-    overflow: hidden;
-}
-
-/* 4. Folder y su contenido */
-.folder-container {
-    position: relative;
-    width: min(100%, 850px);
-    margin: auto;
-}
-
-.folder-image {
-    display: block;
+/* 2. Navegación superior */
+.site-header {
     width: 100%;
-    height: auto;
-    object-fit: contain;
+    padding: 28px 40px;
+    display: flex;
+    justify-content: center;
 }
 
-/* 5. Texto sobre el folder */
-.folder-content {
-    position: absolute;
-    top: 25%;
-    left: 10%;
-    right: 10%;
-    z-index: 2;
-}
-
-.folder-subtitle {
-    font-size: clamp(10px, 1.4vw, 15px);
-    color: #c5c5c5;
-    letter-spacing: 0.5px;
-    margin-bottom: 12px;
-}
-
-.folder-title {
-    font-size: clamp(38px, 7vw, 76px);
-    font-weight: 700;
-    letter-spacing: -3px;
-    color: #ffffff;
-}
-
-/* 6. Navegación */
 .main-nav {
     display: flex;
     justify-content: center;
+    align-items: center;
     flex-wrap: wrap;
-    gap: 28px;
-    margin-top: 35px;
+    gap: 38px;
 }
 
 .main-nav a {
@@ -88,10 +44,67 @@ body {
     color: #ffffff;
 }
 
-/* 7. Adaptación a móviles */
+/* 3. Área principal */
+.hero {
+    min-height: calc(100vh - 75px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* 4. Folder */
+.folder-container {
+    position: relative;
+    width: min(100%, 680px);
+    margin: 0 auto;
+}
+
+.folder-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* 5. Subtítulo sobre el folder */
+.folder-content {
+    position: absolute;
+    top: 25%;
+    left: 10%;
+    right: 10%;
+    z-index: 2;
+}
+
+.folder-subtitle {
+    font-size: clamp(9px, 1.3vw, 14px);
+    color: #c5c5c5;
+    letter-spacing: 0.5px;
+    line-height: 1.5;
+}
+
+/* 6. Adaptación a móviles */
 @media (max-width: 600px) {
+
+    .site-header {
+        padding: 22px 15px;
+    }
+
+    .main-nav {
+        gap: 18px;
+    }
+
+    .main-nav a {
+        font-size: 12px;
+    }
+
     .hero {
-        padding: 25px 14px;
+        min-height: calc(100vh - 80px);
+        padding: 15px;
+    }
+
+    .folder-container {
+        width: 100%;
     }
 
     .folder-content {
@@ -100,11 +113,7 @@ body {
         right: 8%;
     }
 
-    .folder-title {
-        letter-spacing: -1.5px;
-    }
-
-    .main-nav {
-        gap: 18px;
+    .folder-subtitle {
+        font-size: 9px;
     }
 }
