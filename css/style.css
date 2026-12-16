@@ -93,7 +93,7 @@ body {
 }
 
 .folder-subtitle {
-    font-size: clamp(8px, 1.1vw, 12px);
+    font-size: clamp(8px, 1.1vw, 10px);
     color: #c5c5c5;
     letter-spacing: 0.5px;
     line-height: 1.5;
