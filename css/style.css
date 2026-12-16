@@ -56,7 +56,7 @@ body {
 /* 4. Folder */
 .folder-container {
     position: relative;
-    width: min(100%, 680px);
+    width: min(100%, 520px);
     margin: 0 auto;
 }
 
