@@ -30,9 +30,27 @@ body {
     display: flex;
     align-items: center;
     gap: 10px;
+    white-space: nowrap;
+}
+
+.brand-name {
     color: #d4d4d4;
     font-size: 18px;
     font-weight: 600;
+    white-space: nowrap;
+}
+
+.brand-primary {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.brand-secondary {
+    color: #777777;
+    font-size: 14px;
+    font-weight: 400;
     white-space: nowrap;
 }
 
