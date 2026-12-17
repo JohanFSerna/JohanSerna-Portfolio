@@ -233,6 +233,7 @@ body {
     grid-template-columns: 350px 1fr;
     gap: 70px;
     align-items: start;
+   transform: translateY(-20px);
 }
 
 /* LEFT SIDEBAR */
