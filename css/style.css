@@ -359,3 +359,72 @@ body {
     }
 }
 
+/* Contact options */
+
+.contact-details {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    margin-bottom: 50px;
+}
+
+.contact-option {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: #e0e0e0;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.contact-option:hover {
+    color: #ffffff;
+}
+
+.contact-option svg {
+    width: 21px;
+    height: 21px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.phone-option {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.phone-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.phone-option button {
+    background: transparent;
+    border: 1px solid #444444;
+    color: #aaaaaa;
+    padding: 5px 10px;
+    font-size: 11px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.phone-option button:hover {
+    border-color: #ffffff;
+    color: #ffffff;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .contact-details {
+        flex-wrap: wrap;
+        gap: 28px;
+    }
+}
+
