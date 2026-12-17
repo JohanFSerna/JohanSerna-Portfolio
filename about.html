@@ -38,67 +38,167 @@
 
     </header>
 
-    
 <main class="about-page">
-    <section class="about-content">
 
-        <p class="about-label">GET TO KNOW ME</p>
+    <div class="about-layout">
 
-        <h1>About Me</h1>
+        <aside class="about-sidebar">
 
-        <p class="about-description">
-            I am a proactive, adaptable, and fast-learning professional
-            with strong communication, problem-solving, and organizational
-            skills. I bring experience in customer service, team
-            coordination, and daily operations. As a Spanish speaker
-            with professional working proficiency in English, I value
-            clear communication, teamwork, continuous learning, and
-            attention to detail.
-        </p>
+            <p class="about-label">GET TO KNOW ME</p>
 
-    </section>
-    
-<section class="journey-content">
+            <nav class="about-categories">
+                <button class="category-button active"
+                        type="button"
+                        data-category="about">
+                    About Me
+                </button>
 
-    <p class="about-label">MY PATH INTO CYBERSECURITY</p>
+                <button class="category-button"
+                        type="button"
+                        data-category="journey">
+                    My Journey
+                </button>
 
-    <h2>My Journey</h2>
+                <button class="category-button"
+                        type="button"
+                        data-category="tools">
+                    Tools &amp; Technologies
+                </button>
+            </nav>
 
-    <div class="journey-block">
-        <h3>The Transition</h3>
-        <p>
-            My interest in technology and problem-solving led me to pursue
-            a career in cybersecurity. I am committed to developing the
-            technical knowledge and practical skills needed to help
-            organizations protect their systems, networks, and digital
-            information.
-        </p>
+        </aside>
+
+        <section class="about-display">
+
+            <!-- ABOUT ME -->
+            <div class="category-content active" id="about">
+                <p class="about-description">
+                    I am a proactive, adaptable, and fast-learning professional
+                    with strong communication, problem-solving, and organizational
+                    skills. I bring experience in customer service, team
+                    coordination, and daily operations. As a Spanish speaker
+                    with professional working proficiency in English, I value
+                    clear communication, teamwork, continuous learning, and
+                    attention to detail.
+                </p>
+            </div>
+
+            <!-- MY JOURNEY -->
+            <div class="category-content" id="journey" hidden>
+
+                <div class="journey-block">
+                    <h3>The Transition</h3>
+                    <p>
+                        My interest in technology and problem-solving led me to pursue
+                        a career in cybersecurity. I am committed to developing the
+                        technical knowledge and practical skills needed to help
+                        organizations protect their systems, networks, and digital
+                        information.
+                    </p>
+                </div>
+
+                <div class="journey-block">
+                    <h3>Areas of Interest</h3>
+                    <p>
+                        My professional interests include Security Operations (SOC),
+                        Network Security, Threat Detection, Incident Response, and
+                        Penetration Testing. I aim to build a strong foundation in
+                        defensive security while continuing to explore offensive security.
+                    </p>
+                </div>
+
+                <div class="journey-block">
+                    <h3>My Commitment</h3>
+                    <p>
+                        I believe cybersecurity is built on protecting the
+                        confidentiality of information, maintaining its integrity,
+                        and ensuring its availability. These principles guide my
+                        approach to security and my commitment to protecting
+                        digital environments.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- TOOLS & TECHNOLOGIES -->
+            <div class="category-content" id="tools" hidden>
+
+                <div class="tools-grid">
+
+                    <div class="tool-item">
+                        <img src="https://cdn.simpleicons.org/python"
+                             alt="Python logo">
+                        <span>Python</span>
+                    </div>
+
+                    <div class="tool-item">
+                        <img src="https://cdn.simpleicons.org/linux"
+                             alt="Linux logo">
+                        <span>Linux</span>
+                    </div>
+
+                    <div class="tool-item">
+                        <img src="https://cdn.simpleicons.org/mysql"
+                             alt="SQL logo">
+                        <span>SQL</span>
+                    </div>
+
+                    <div class="tool-item">
+                        <img src="https://cdn.simpleicons.org/splunk"
+                             alt="Splunk logo">
+                        <span>Splunk</span>
+                    </div>
+
+                    <div class="tool-item">
+                        <img src="https://cdn.simpleicons.org/wireshark"
+                             alt="Wireshark logo">
+                        <span>Wireshark</span>
+                    </div>
+
+                    <div class="tool-item">
+                        <img src="https://cdn.simpleicons.org/googlecloud"
+                             alt="Google Cloud logo">
+                        <span>Google Chronicle</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
     </div>
-
-    <div class="journey-block">
-        <h3>Areas of Interest</h3>
-        <p>
-            My professional interests include Security Operations (SOC),
-            Network Security, Threat Detection, Incident Response, and
-            Penetration Testing. I aim to build a strong foundation in
-            defensive security while continuing to explore offensive security.
-        </p>
-    </div>
-
-    <div class="journey-block">
-        <h3>My Commitment</h3>
-        <p>
-            I believe cybersecurity is built on protecting the
-            confidentiality of information, maintaining its integrity,
-            and ensuring its availability. These principles guide my
-            approach to security and my commitment to protecting
-            digital environments.
-        </p>
-    </div>
-
-</section>
 
 </main>
+
+<script>
+    const categoryButtons = document.querySelectorAll(".category-button");
+    const categoryContents = document.querySelectorAll(".category-content");
+
+    categoryButtons.forEach(button => {
+        button.addEventListener("click", () => {
+
+            const selectedCategory = button.dataset.category;
+
+            categoryButtons.forEach(item => {
+                item.classList.remove("active");
+            });
+
+            categoryContents.forEach(content => {
+                content.classList.remove("active");
+                content.hidden = true;
+            });
+
+            button.classList.add("active");
+
+            const selectedContent = document.getElementById(selectedCategory);
+            selectedContent.hidden = false;
+            selectedContent.classList.add("active");
+
+        });
+    });
+</script>
+
 
 
 </body>
