@@ -212,6 +212,69 @@ body {
     }
 }
 
+/* =================================
+   ABOUT ME PAGE
+================================= */
+
+.about-page {
+    min-height: calc(100vh - 90px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 40px;
+}
+
+.about-content {
+    width: 100%;
+    max-width: 850px;
+    transform: translateY(-20px);
+}
+
+.about-label {
+    color: #888888;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.about-content h1 {
+    color: #ffffff;
+    font-size: clamp(42px, 6vw, 68px);
+    font-weight: 400;
+    letter-spacing: -2px;
+    margin-bottom: 28px;
+}
+
+.about-description {
+    max-width: 760px;
+    color: #aaaaaa;
+    font-size: 17px;
+    line-height: 1.9;
+    font-weight: 300;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .about-page {
+        min-height: calc(100vh - 130px);
+        padding: 55px 25px;
+    }
+
+    .about-content {
+        transform: none;
+    }
+
+    .about-content h1 {
+        font-size: 44px;
+    }
+
+    .about-description {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+}
+
 
 /* =================================
    7. CONTACT PAGE
