@@ -212,6 +212,8 @@ body {
     }
 }
 
+
+
 /* =================================
    ABOUT ME PAGE
 ================================= */
@@ -219,192 +221,136 @@ body {
 .about-page {
     min-height: calc(100vh - 90px);
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: center;
     padding: 60px 40px;
 }
 
-.about-content {
+.about-layout {
     width: 100%;
-    max-width: 850px;
-    transform: translateY(-20px);
+    max-width: 1100px;
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 70px;
+    align-items: start;
+}
+
+/* LEFT SIDEBAR */
+
+.about-sidebar {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 420px;
 }
 
 .about-label {
     color: #888888;
     font-size: 12px;
+    font-weight: 400;
     letter-spacing: 3px;
-    margin-bottom: 22px;
+    margin-bottom: 35px;
 }
 
-.about-content h1 {
-    color: #ffffff;
+.about-categories {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+}
+
+.category-button {
+    background: none;
+    border: none;
+    padding: 0;
+    color: #555555;
+    font-family: inherit;
     font-size: clamp(42px, 6vw, 68px);
     font-weight: 400;
+    line-height: 1.05;
     letter-spacing: -2px;
-    margin-bottom: 28px;
+    text-align: left;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.category-button:hover {
+    color: #bbbbbb;
+}
+
+.category-button.active {
+    color: #ffffff;
+}
+
+/* RIGHT CONTENT */
+
+.about-display {
+    width: 100%;
+    min-height: 420px;
+}
+
+.category-content {
+    display: none;
+}
+
+.category-content.active {
+    display: block;
+}
+
+.category-content[hidden] {
+    display: none !important;
 }
 
 .about-description {
-    max-width: 760px;
+    max-width: 750px;
     color: #aaaaaa;
     font-size: 17px;
     line-height: 1.9;
     font-weight: 300;
 }
 
-/* Mobile */
-
-@media (max-width: 600px) {
-    .about-page {
-        min-height: calc(100vh - 130px);
-        padding: 55px 25px;
-    }
-
-    .about-content {
-        transform: none;
-    }
-
-    .about-content h1 {
-        font-size: 44px;
-    }
-
-    .about-description {
-        font-size: 15px;
-        line-height: 1.8;
-    }
-}
-
-
-/* =================================
-   ABOUT ME - PAGE LAYOUT
-================================= */
-
-.about-page {
-    min-height: auto;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: flex-start;
-    padding: 100px 40px 120px;
-}
-
-.about-content {
-    width: 100%;
-    max-width: 850px;
-    transform: none;
-}
-
-.journey-content {
-    width: 100%;
-    max-width: 850px;
-    margin-top: 110px;
-}
-
-.journey-content h2 {
-    color: #ffffff;
-    font-size: clamp(36px, 5vw, 52px);
-    font-weight: 400;
-    letter-spacing: -1.5px;
-    margin-bottom: 45px;
-}
+/* MY JOURNEY */
 
 .journey-block {
-    margin-bottom: 38px;
+    margin-bottom: 28px;
 }
 
 .journey-block h3 {
     color: #e0e0e0;
     font-size: 19px;
     font-weight: 500;
-    margin-bottom: 14px;
+    margin-bottom: 12px;
 }
 
 .journey-block p {
-    max-width: 760px;
+    max-width: 750px;
     color: #aaaaaa;
     font-size: 16px;
-    line-height: 1.9;
+    line-height: 1.8;
     font-weight: 300;
 }
 
-/* Mobile */
+/* TOOLS & TECHNOLOGIES */
 
-@media (max-width: 600px) {
-    .about-page {
-        padding: 65px 25px 80px;
-    }
-
-    .journey-content {
-        margin-top: 75px;
-    }
-
-    .journey-content h2 {
-        font-size: 38px;
-        margin-bottom: 35px;
-    }
-
-    .journey-block h3 {
-        font-size: 17px;
-    }
-
-    .journey-block p {
-        font-size: 14px;
-    }
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px 25px;
 }
 
-
-/* ABOUT PAGE - REFINED LAYOUT */
-
-.about-page {
-    min-height: calc(100vh - 90px);
-    padding: 60px 40px;
-    align-items: flex-start;
+.tool-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    color: #aaaaaa;
+    font-size: 14px;
 }
 
-.about-layout {
-    max-width: 1100px;
-    grid-template-columns: 350px 1fr;
-    gap: 70px;
-    align-items: start;
-}
-
-/* CATEGORY NAVIGATION */
-
-.about-sidebar {
-    height: 420px;
-}
-
-.about-sidebar .about-label {
-    margin-bottom: 35px;
-}
-
-.about-categories {
-    gap: 22px;
-}
-
-.category-button {
-    font-size: clamp(42px, 6vw, 68px);
-    font-weight: 400;
-    line-height: 1.05;
-    letter-spacing: -2px;
-    white-space: nowrap;
-}
-
-.category-button.active {
-    color: #ffffff;
-    font-weight: 400;
-}
-
-.category-button:not(.active) {
-    color: #555555;
-}
-
-/* CONTENT PANEL */
-
-.about-display {
-    height: 420px;
-    overflow-y: auto;
+.tool-item img {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
 }
 
 /* MOBILE */
@@ -429,12 +375,30 @@ body {
     }
 
     .category-button {
-        font-size: 30px;
+        font-size: 44px;
         white-space: normal;
     }
 
     .about-display {
         min-height: 320px;
+    }
+
+    .about-description {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .journey-block h3 {
+        font-size: 17px;
+    }
+
+    .journey-block p {
+        font-size: 14px;
+    }
+
+    .tools-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 28px 20px;
     }
 }
 
