@@ -51,5 +51,44 @@
 
     </main>
 
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    const links = document.querySelectorAll(".main-nav a");
+
+    links.forEach(link => {
+        link.addEventListener("click", event => {
+
+            const destination = link.getAttribute("href");
+
+            if (
+                !destination ||
+                destination.startsWith("#") ||
+                link.target === "_blank" ||
+                event.ctrlKey ||
+                event.metaKey ||
+                event.shiftKey ||
+                event.altKey
+            ) {
+                return;
+            }
+
+            event.preventDefault();
+
+            document.body.style.animation = "none";
+            document.body.style.transition = "opacity 0.3s ease";
+            document.body.style.opacity = "0";
+
+            setTimeout(() => {
+                window.location.href = destination;
+            }, 300);
+
+        });
+    });
+
+});
+</script>
+</body>
+
 </body>
 </html>
