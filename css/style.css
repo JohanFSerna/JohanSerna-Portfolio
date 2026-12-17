@@ -277,6 +277,84 @@ body {
 
 
 /* =================================
+   ABOUT ME - PAGE LAYOUT
+================================= */
+
+.about-page {
+    min-height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 100px 40px 120px;
+}
+
+.about-content {
+    width: 100%;
+    max-width: 850px;
+    transform: none;
+}
+
+.journey-content {
+    width: 100%;
+    max-width: 850px;
+    margin-top: 110px;
+}
+
+.journey-content h2 {
+    color: #ffffff;
+    font-size: clamp(36px, 5vw, 52px);
+    font-weight: 400;
+    letter-spacing: -1.5px;
+    margin-bottom: 45px;
+}
+
+.journey-block {
+    margin-bottom: 38px;
+}
+
+.journey-block h3 {
+    color: #e0e0e0;
+    font-size: 19px;
+    font-weight: 500;
+    margin-bottom: 14px;
+}
+
+.journey-block p {
+    max-width: 760px;
+    color: #aaaaaa;
+    font-size: 16px;
+    line-height: 1.9;
+    font-weight: 300;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .about-page {
+        padding: 65px 25px 80px;
+    }
+
+    .journey-content {
+        margin-top: 75px;
+    }
+
+    .journey-content h2 {
+        font-size: 38px;
+        margin-bottom: 35px;
+    }
+
+    .journey-block h3 {
+        font-size: 17px;
+    }
+
+    .journey-block p {
+        font-size: 14px;
+    }
+}
+
+
+/* =================================
    7. CONTACT PAGE
 ================================= */
 
