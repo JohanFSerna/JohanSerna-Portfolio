@@ -420,7 +420,7 @@ body {
 .contact-content {
     width: 100%;
     max-width: 750px;
-    transform: translateY(-20px);
+    transform: translateY(-35px);
 }
 
 .contact-label {
