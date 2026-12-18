@@ -427,6 +427,7 @@ body {
 
 .contact-left {
     width: 100%;
+    padding-top: 8px; /* Alinea ópticamente la parte superior con el formulario */
 }
 
 .contact-right {
