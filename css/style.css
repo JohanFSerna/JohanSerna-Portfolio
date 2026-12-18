@@ -424,6 +424,7 @@ body {
     gap: 50px;
     align-items: start;
     transform: translateY(-20px);
+    margin: 0 auto;
 }
 
 .contact-left {
