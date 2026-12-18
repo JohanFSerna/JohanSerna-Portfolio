@@ -1,1 +1,206 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Me | Johan Serna</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <div class="brand">
+            <svg class="brand-icon" viewBox="0 0 48 48">
+                <path d="M24 3 L41 10 V22 C41 33 34 41 24 45 C14 41 7 33 7 22 V10 Z"/>
+                <rect x="17" y="21" width="14" height="12" rx="2"/>
+                <path d="M20 21 V17 A4 4 0 0 1 28 17 V21"/>
+                <circle cx="24" cy="26" r="1.5"/>
+                <path d="M24 27.5 V30"/>
+            </svg>
+
+            <span class="brand-name">Johan Serna</span>
+            <span class="brand-primary">| Cybersecurity &amp; IT Support</span>
+            <span class="brand-secondary">| Network &amp; System Defense</span>
+        </div>
+
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About Me</a>
+            <a href="why-me.html">Why Me</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+<main class="about-page">
+
+    <div class="about-layout">
+
+        <aside class="about-sidebar">
+
+            <p class="about-label">GET TO KNOW ME</p>
+
+            <nav class="about-categories">
+                <button class="category-button active"
+                        type="button"
+                        data-category="about">
+                    About Me
+                </button>
+
+                <button class="category-button"
+                        type="button"
+                        data-category="journey">
+                    My Journey
+                </button>
+
+                <button class="category-button"
+                        type="button"
+                        data-category="tools">
+                    Tools
+                </button>
+            </nav>
+
+        </aside>
+
+        <section class="about-display">
+
+            <!-- ABOUT ME -->
+            <div class="category-content active" id="about">
+                <p class="about-description">
+                    I am a proactive, adaptable, and fast-learning professional
+                    with strong communication, problem-solving, and organizational
+                    skills. I bring experience in customer service, team
+                    coordination, and daily operations. As a Spanish speaker
+                    with professional working proficiency in English, I value
+                    clear communication, teamwork, continuous learning, and
+                    attention to detail.
+                </p>
+            </div>
+
+            <!-- MY JOURNEY -->
+            <div class="category-content" id="journey" hidden>
+
+                <div class="journey-block">
+                    <h3>The Transition</h3>
+                    <p>
+                        My interest in technology and problem-solving led me to pursue
+                        a career in cybersecurity. I am committed to developing the
+                        technical knowledge and practical skills needed to help
+                        organizations protect their systems, networks, and digital
+                        information.
+                    </p>
+                </div>
+
+                <div class="journey-block">
+                    <h3>Areas of Interest</h3>
+                    <p>
+                        My professional interests include Security Operations (SOC),
+                        Network Security, Threat Detection, Incident Response, and
+                        Penetration Testing. I aim to build a strong foundation in
+                        defensive security while continuing to explore offensive security.
+                    </p>
+                </div>
+
+                <div class="journey-block">
+                    <h3>My Commitment</h3>
+                    <p>
+                        I believe cybersecurity is built on protecting the
+                        confidentiality of information, maintaining its integrity,
+                        and ensuring its availability. These principles guide my
+                        approach to security and my commitment to protecting
+                        digital environments.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- TOOLS & TECHNOLOGIES -->
+            <div class="category-content" id="tools" hidden>
+
+                <div class="tools-grid">
+
+                    <div class="tool-item">
+                        <img src="https://cdn.simpleicons.org/python"
+                             alt="Python logo">
+                        <span>Python</span>
+                    </div>
+
+                    <div class="tool-item">
+                        <img src="https://cdn.simpleicons.org/linux"
+                             alt="Linux logo">
+                        <span>Linux</span>
+                    </div>
+
+                    <div class="tool-item">
+                        <img src="https://cdn.simpleicons.org/mysql"
+                             alt="SQL logo">
+                        <span>SQL</span>
+                    </div>
+
+                    <div class="tool-item">
+                        <img src="https://cdn.simpleicons.org/splunk"
+                             alt="Splunk logo">
+                        <span>Splunk</span>
+                    </div>
+
+                    <div class="tool-item">
+                        <img src="https://cdn.simpleicons.org/wireshark"
+                             alt="Wireshark logo">
+                        <span>Wireshark</span>
+                    </div>
+
+                    <div class="tool-item">
+                        <img src="https://cdn.simpleicons.org/googlecloud"
+                             alt="Google Cloud logo">
+                        <span>Google Chronicle</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</main>
+
+<script>
+    const categoryButtons = document.querySelectorAll(".category-button");
+    const categoryContents = document.querySelectorAll(".category-content");
+
+    categoryButtons.forEach(button => {
+        button.addEventListener("click", () => {
+
+            const selectedCategory = button.dataset.category;
+
+            categoryButtons.forEach(item => {
+                item.classList.remove("active");
+            });
+
+            categoryContents.forEach(content => {
+                content.classList.remove("active");
+                content.hidden = true;
+            });
+
+            button.classList.add("active");
+
+            const selectedContent = document.getElementById(selectedCategory);
+            selectedContent.hidden = false;
+            selectedContent.classList.add("active");
+
+        });
+    });
+</script>
+
+
+
+</body>
+</html>
