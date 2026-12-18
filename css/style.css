@@ -419,7 +419,18 @@ body {
 .contact-content {
     width: 100%;
     max-width: 1100px;
-    transform: translateY(-20px);
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 50px;
+    align-items: start;
+}
+
+.contact-left {
+    width: 100%;
+}
+
+.contact-right {
+    width: 100%;
 }
 
 .contact-label {
@@ -603,8 +614,9 @@ body {
         min-height: calc(100vh - 130px);
         padding: 55px 25px;
     }
-
-    .contact-content {
+   .contact-content {
+        grid-template-columns: 1fr;
+        gap: 36px;
         transform: none;
     }
 
@@ -612,17 +624,16 @@ body {
         font-size: 44px;
     }
 
-    .contact-intro {
+     .contact-intro {
         font-size: 14px;
         margin-bottom: 28px;
     }
-
     .contact-details {
         gap: 24px;
         margin-bottom: 32px;
     }
 
-    .form-row {
+     .form-row {
         grid-template-columns: 1fr;
     }
 }
