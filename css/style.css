@@ -403,6 +403,21 @@ body {
     }
 }
 
+/* ABOUT ME CATEGORY TRANSITION */
+.category-button {
+    transition: color 0.4s ease;
+}
+
+.category-content.active {
+    animation: pageFadeIn 1.2s ease both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .category-content.active {
+        animation: none;
+    }
+}
+
 
 /* =================================
    7. CONTACT PAGE
